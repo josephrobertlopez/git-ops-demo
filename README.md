@@ -1,4 +1,11 @@
 # Git Operations Demo Repository
+
+> **Status:** Finished teaching material.
+>
+> **Family:** Talks and demos
+>
+> **Start here:** [git-presentation.md](git-presentation.md)
+
 ## Learn Git Through Real Developer Stories
 
 🎯 **Complete Git Learning System** with 7 hands-on scenarios, realistic commits, and progressive skill building.
